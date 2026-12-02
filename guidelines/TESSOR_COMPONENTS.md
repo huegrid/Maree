@@ -551,4 +551,4 @@ When you add a new Tessor component:
 1. Create the component file in `src/app/components/ui/`.
 2. Add an entry to this file with the component name, file path, props table, and a usage example.
 3. Update the `<!-- Last updated: ... -->` date at the top of this file.
-4. Add it to `CLAUDE.md` → Project Structure section under `ui/`.
+4. Add it to `docs/ARCHITECTURE.md` → Project Structure section under `ui/`.
