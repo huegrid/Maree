@@ -12,16 +12,16 @@ Before closing a task, check whether any changes fall into the categories below.
 
 | Change category | Affected docs |
 |-----------------|--------------|
-| Add or remove a shape type (e.g. new `Triangle` in `SHAPES`) | `CLAUDE.md` → Shape Types section; `guidelines/AGENT_ITERATION.md` → update relevant recipes |
+| Add or remove a shape type (e.g. new `Triangle` in `SHAPES`) | `docs/ARCHITECTURE.md` → Shape Types section; `guidelines/AGENT_ITERATION.md` → update relevant recipes |
 | Change a shape's rendering logic or props (`RenderShape.tsx`, `shapes.ts`) | No doc update required unless the shape type itself is added/removed |
 | Add, rename, or change a Tessor UI control or its props | `guidelines/TESSOR_COMPONENTS.md` |
-| Add or remove a UI panel or major component | `CLAUDE.md` → Project Structure section |
-| Move, rename, or restructure source files or directories | `CLAUDE.md` → Project Structure section |
-| Change the `PatternConfig` schema or add/remove config fields | `CLAUDE.md` → Active State Slices / Panel Tabs sections |
-| Change the tab order or introduce a new tab | `CLAUDE.md` → Panel Tabs section |
-| Add or change a utility module in `src/app/utils/` | `CLAUDE.md` → Project Structure section (utils list) |
+| Add or remove a UI panel or major component | `docs/ARCHITECTURE.md` → Project Structure section |
+| Move, rename, or restructure source files or directories | `docs/ARCHITECTURE.md` → Project Structure section |
+| Change the `PatternConfig` schema or add/remove config fields | `docs/ARCHITECTURE.md` → Active State Slices / Panel Tabs sections |
+| Change the tab order or introduce a new tab | `docs/ARCHITECTURE.md` → Panel Tabs section |
+| Add or change a utility module in `src/app/utils/` | `docs/ARCHITECTURE.md` → Project Structure section (utils list) |
 | Add or remove a clip SVG or change clip loading logic | No doc update required (clip assets are self-describing) |
-| Add a new architectural subsystem (e.g. new export pipeline, animation engine) | `CLAUDE.md` and `guidelines/AGENT_ITERATION.md` |
+| Add a new architectural subsystem (e.g. new export pipeline, animation engine) | `docs/ARCHITECTURE.md` and `guidelines/AGENT_ITERATION.md` |
 | Trivial changes: bug fixes, style tweaks, copy edits | No doc update required |
 
 ---
@@ -30,7 +30,7 @@ Before closing a task, check whether any changes fall into the categories below.
 
 Follow these steps for each task:
 
-1. **Read `CLAUDE.md`** — confirm the project structure, shape types, and pattern system match your mental model before making changes.
+1. **Read `CLAUDE.md` and `docs/ARCHITECTURE.md`** — confirm the project structure, shape types, and pattern system match your mental model before making changes.
 2. **Check this file** — identify which doc(s) your change category affects.
 3. **Implement the change.**
 4. **Update affected docs** — do this in the same task, not as a follow-up.
@@ -188,7 +188,7 @@ const ELEMENTS = [
 
 ### Step 8 — Update docs
 
-- Update `CLAUDE.md` → Shape Types section.
+- Update `docs/ARCHITECTURE.md` → Shape Types section.
 - Update this file if the new shape requires additional recipes.
 
 ### Step 9 — Verify
@@ -323,7 +323,7 @@ When adding a new Tessor UI control variant:
 1. Implement the component in `src/app/components/ui/`.
 2. Export it from the `ui/` barrel if one exists.
 3. Update `guidelines/TESSOR_COMPONENTS.md` with the new component's props, variants, and usage example.
-4. Update `CLAUDE.md` → Project Structure section if it is a new file.
+4. Update `docs/ARCHITECTURE.md` → Project Structure section if it is a new file.
 
 ---
 
@@ -425,5 +425,5 @@ Update `guidelines/TESSOR_COMPONENTS.md` if the sub-control interface changes. N
 When moving, renaming, or restructuring files:
 
 1. Update all import paths across the codebase.
-2. Update `CLAUDE.md` → Project Structure section.
+2. Update `docs/ARCHITECTURE.md` → Project Structure section.
 3. Run the app to confirm nothing is broken.
